@@ -25,7 +25,7 @@ Could not resolve all dependencies for configuration ':app:_debugApk'.
 * 然后重新 `react-native run-android `
 
 
-## 4、作业
+## 3、作业
 
 迭代上期的Demo，实现一个FlatList列表，带数据请求，页面刷新，（可以自己找API写其他的列表页面，比如豆瓣电影）
 
@@ -40,7 +40,7 @@ salePlatformId:60CBE5FE-71A7-4660-9BEC-1422227D6ADB
 AppVersion:1.9.0
 ```
 
-#####页面参考：
+#### 页面参考：
 
 <img src="https://ws4.sinaimg.cn/large/72ebc0edgy1fvqij389akj20ku112kbw.jpg" alt="image" width="50%" height="50%">
 
